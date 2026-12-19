@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <pre>
+        print("EMPLOYEE SALARY MANAGEMENT")
+        employee_name = input("Enter Employee Name: ")
+        employee_id = input("Enter Employee ID: ")
+        basic_salary = float(input("Enter Basic Salary: "))
+        da = basic_salary * 10 / 100
+        bonus = basic_salary * 10 / 100
+        pf = basic_salary * 12 / 100
+        other_deduction = float(input("Enter Other Deduction: "))
+        gross_salary = basic_salary + da + bonus
+        net_salary = gross_salary - pf - other_deduction
+        print("Employee Name:", employee_name)
+        print("Employee ID:", employee_id)
+        print("Basic Salary: Rs.", basic_salary)
+        print("DA Allowance: Rs.", da)
+        print("Bonus: Rs.", bonus)
+        print("Gross Salary: Rs.", gross_salary)
+        print("PF Deduction: Rs.", pf)
+        print("Other Deduction: Rs.", other_deduction)
+        print("Net Salary: Rs.", net_salary)
+    </pre>
+</body>
+</html>
